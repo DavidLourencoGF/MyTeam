@@ -1,0 +1,7 @@
+{
+  "name": "MyTeam - Gerenciador de Equipe",
+  "description": "A professional and modern soccer team management SPA featuring roster management, match scheduling, tactical visualization, and AI-powered tactical insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
